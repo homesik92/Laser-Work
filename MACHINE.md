@@ -21,8 +21,8 @@ ask the session owner rather than assuming them. Recorded as D-4.
 | Focus | Fixed-focus module, set by height with the supplied focus gauge; focal distance _to confirm_ (Longer lists 50 mm for the 10W module) |
 | Spot size | 0.06 × 0.06 mm (manufacturer's figure) |
 | Maximum speed | 10,000 mm/min (≈167 mm/s) |
-| Air assist | _to fill in_ (not built in on the original RAY5) |
-| Fume extraction | _to fill in_ |
+| Air assist | **None** (2026-11-30). Expect more charring on cut edges and more flare-ups; cutting settings in `MATERIALS.md` are for no air assist until this changes |
+| Fume extraction | **None**; the space is ventilated on two sides (open air, not ducted) |
 | Built-in protection | Flame detection (stops the job and alarms), movement/tilt detection |
 | Camera | _to fill in_ |
 | Speed units in LightBurn | _to choose_: mm/min or mm/s (Edit → Settings). `MATERIALS.md` uses whichever is chosen here: **_to fill in_** |

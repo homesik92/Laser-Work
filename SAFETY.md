@@ -26,8 +26,12 @@ treat as the authority for their machine.
 
 - **Ventilation or fume extraction runs for every job.** Laser smoke from wood, leather and
   acrylic is harmful to breathe.
-- **Air assist** reduces flare-ups and charring when cutting; check `MACHINE.md` for whether
-  the machine has it.
+- **Air assist** reduces flare-ups and charring when cutting. **This machine has none
+  (`MACHINE.md`)**, so watch cuts closely, especially slow multi-pass cuts in wood, which are
+  where flare-ups start.
+- **This setup has no fume extraction**, only a space ventilated on two sides. Keep both sides
+  open during and after a job, stay out of the smoke plume, and prefer materials with milder
+  smoke (solid wood, card, leather) over heavy smokers (MDF, acrylic) until there is extraction.
 
 ## Materials
 
