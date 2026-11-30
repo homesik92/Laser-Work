@@ -1,0 +1,59 @@
+# Machine profile
+
+What the laser is and what it can do. Every design and every setting depends on this page.
+Fields marked _to confirm_ are from the manufacturer's listings, not yet checked on this machine;
+ask the session owner rather than assuming them. Recorded as D-4.
+
+## Laser: Longer RAY5 10W
+
+| Field | Value |
+| --- | --- |
+| Make and model | Longer RAY5, 10W laser module |
+| Laser type | **Diode**, blue, ≈450 nm |
+| Optical power | **10 W** (the "60W" in the listing is the module's electrical input, not the beam power) |
+| Frame | Open frame, no enclosure: eyewear rated for 450 nm is required (`SAFETY.md`) |
+| Controller | Built-in 32-bit board running **GRBL** |
+| Connections | USB, Wi-Fi, TF (microSD) card for offline jobs; 3.5" touch screen |
+| LightBurn device type | GRBL (manual setup: GRBL → Serial/USB, X 400, Y 400) |
+| LightBurn version | _to fill in_ |
+| Working area | **400 × 400 mm** |
+| Origin | _to confirm_ (GRBL lasers usually home to front-left or rear-left) |
+| Focus | Fixed-focus module, set by height with the supplied focus gauge; focal distance _to confirm_ (Longer lists 50 mm for the 10W module) |
+| Spot size | 0.06 × 0.06 mm (manufacturer's figure) |
+| Maximum speed | 10,000 mm/min (≈167 mm/s) |
+| Air assist | _to fill in_ (not built in on the original RAY5) |
+| Fume extraction | _to fill in_ |
+| Built-in protection | Flame detection (stops the job and alarms), movement/tilt detection |
+| Camera | _to fill in_ |
+| Speed units in LightBurn | _to choose_: mm/min or mm/s (Edit → Settings). `MATERIALS.md` uses whichever is chosen here: **_to fill in_** |
+
+What a 10 W diode does well: engraving wood, leather, card, slate, anodised aluminium, coated
+metals and painted surfaces; cutting thin wood and plywood (a few mm per pass; thicker takes
+multiple passes) and dark or opaque acrylic.
+What it cannot do: **clear or blue/transparent acrylic** (450 nm light passes straight through),
+bare metal cutting, or bare glass without a coating or marking spray.
+
+## Rotary: Longer roller rotary (Y-axis)
+
+| Field | Value |
+| --- | --- |
+| Type | Roller rotary, replaces the Y axis |
+| Hook-up | Unplug the Y-axis motor cable from the laser and plug it into the rotary |
+| LightBurn | Laser Tools → Rotary Setup: type **Roller**, rotary axis **Y**, roller diameter, object diameter, enable rotary |
+| Roller diameter | _to measure_ |
+| Steps / mm per rotation | _to calibrate_ (wrap tape, mark, engrave a test line and check it meets itself) |
+| Maximum object diameter / length | _to fill in_ |
+| Notes | GRBL's Y max-travel limit can stop a long rotary job with an error; LightBurn's docs cover this. |
+
+Sources: Longer's RAY5 10W product page and RAY5 rotary manual; LightBurn's GCode rotary
+documentation. Rotary steps-per-rotation values from other owners are a starting point only.
+
+## Notes
+
+_Quirks, calibration notes and maintenance (lens cleaning, module hours, belt tension)._
+
+## Changes
+
+Hardware changes (a new module, air assist, an enclosure, the Y-axis extension) are recorded in
+`DECISIONS.md`, because they can make earlier `MATERIALS.md` rows unreliable. Mark affected rows
+as needing a re-test.

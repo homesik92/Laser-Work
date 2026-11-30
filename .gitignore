@@ -1,0 +1,24 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+
+# Personalised and customer work: real names, dates, photos, orders (D-2).
+# The repository is public; commit a placeholder template instead.
+private/
+
+# LightBurn backups and autosaves
+*.lbrn2.bak
+*.lbrn.bak
+*~
+
+# Large source photos before preparation (commit the prepared image only)
+raw-photos/
+
+# Git worktrees for parallel sessions
+.claude/worktrees/
+
+# Python bytecode, if tools/ ever gains scripts
+__pycache__/
+*.pyc
