@@ -15,7 +15,7 @@ ask the session owner rather than assuming them. Recorded as D-4.
 | Controller | Built-in 32-bit board running **GRBL** |
 | Connections | USB, Wi-Fi, TF (microSD) card for offline jobs; 3.5" touch screen |
 | LightBurn device type | GRBL (manual setup: GRBL → Serial/USB, X 400, Y 400) |
-| LightBurn version | _to fill in_ |
+| LightBurn version | **2.2.01**, Pro trial; trial ends about **2026-12-18** (licence choice: ROADMAP 0.7) |
 | Working area | **400 × 400 mm** |
 | Origin | _to confirm_ (GRBL lasers usually home to front-left or rear-left) |
 | Focus | Fixed-focus module, set by height with the supplied focus gauge; focal distance _to confirm_ (Longer lists 50 mm for the 10W module) |
