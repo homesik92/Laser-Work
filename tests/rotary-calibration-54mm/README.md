@@ -37,3 +37,4 @@ If the mark is too faint to see, raise power in steps of 5%. Cardboard catches f
 | --- | --- | --- |
 | 2026-12-01 | 3,000/10: no mark. | Raise power. |
 | 2026-12-01 | 3,000/25: square and wrap line marked clearly. Along the tube: 2" (50.8 mm, correct). Around the tube: 1 11/16" (42.9 mm, **86%**). Wrap-line ticks 1 15/16" (49 mm) apart, more than the square predicts (about 24 mm), so the tube may also be slipping or walking on the rollers. | `$101` 56 → **65.3** (50 × 56 ÷ 42.9); weight the tube; re-run. |
+| 2026-12-01 | `$101`=65.3, tube weighted: square 2" along, 1 15/16" (49.2 mm) around; wrap overlapped by 1/8" (3.2 mm, 1.9% too far). No sign of slipping. | `$101` → **64.1** (65.3 × 169.6 ÷ 172.8). Confirm on the next cylinder. |
