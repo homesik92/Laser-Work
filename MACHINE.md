@@ -40,12 +40,17 @@ bare metal cutting, or bare glass without a coating or marking spray.
 | Type | Roller rotary, replaces the Y axis |
 | Hook-up | Unplug the Y-axis motor cable from the laser and plug it into the rotary |
 | LightBurn | Laser Tools → Rotary Setup: type **Roller**, rotary axis **Y**, roller diameter, object diameter, enable rotary |
-| Roller diameter | _to measure_ |
-| Steps / mm per rotation | _to calibrate_ (wrap tape, mark, engrave a test line and check it meets itself) |
+| Installed | Not yet (2026-12-01); first calibration on cardboard tubes |
+| Cable | Y-motor extension cable with **two white plugs** (the black-terminal cable is for other brands' wiring) |
+| Placement | Rollers parallel to the X axis, level, stable, nothing under the rollers |
+| GRBL `$101` (Y steps/mm) | **56.00** with the roller fitted (manual's value). Flat-bed value: _record before changing_ (other owners report 80). **Restore it when the roller comes off.** |
+| Roller diameter | **18 mm** (manual's value; measure to confirm) |
+| mm per rotation | **56.52** (manual's value: π × 18) |
+| Calibration | Engrave a 50 × 50 mm square, measure the around-the-tube side; new `$101` = 50 × current value ÷ measured length; repeat until accurate (manual's method). Also check a line all the way round meets itself. |
 | Maximum object diameter / length | _to fill in_ |
 | Notes | GRBL's Y max-travel limit can stop a long rotary job with an error; LightBurn's docs cover this. |
 
-Sources: Longer's RAY5 10W product page and RAY5 rotary manual; LightBurn's GCode rotary
+Sources: Longer's RAY5 10W product page; the LONGER RAY5 Rotary Roller User Manual V1.0 (manualslib.com/manual/3046665); LightBurn's GCode rotary
 documentation. Rotary steps-per-rotation values from other owners are a starting point only.
 
 ## Notes
