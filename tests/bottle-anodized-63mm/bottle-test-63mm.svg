@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57.000mm" height="203.491mm" viewBox="0 0 57.000 203.491">
+  <!-- Bottle test, 63.5 mm (2.5 in) diameter. Blue (layer 01) = Line: 30 mm square + one full wrap (199.491 mm). Ladder: 8 mm fill squares on layers 02-06. -->
+  <rect x="2" y="2" width="30" height="30" fill="none" stroke="#0000FF" stroke-width="0.1"/>
+  <!-- layer 02: 20% --><rect x="38" y="2" width="8" height="8" fill="#FF0000" stroke="#FF0000" stroke-width="0.1"/>
+  <!-- layer 03: 30% --><rect x="38" y="14" width="8" height="8" fill="#00E000" stroke="#00E000" stroke-width="0.1"/>
+  <!-- layer 04: 40% --><rect x="38" y="26" width="8" height="8" fill="#D0D000" stroke="#D0D000" stroke-width="0.1"/>
+  <!-- layer 05: 50% --><rect x="38" y="38" width="8" height="8" fill="#FF8000" stroke="#FF8000" stroke-width="0.1"/>
+  <!-- layer 06: 60% --><rect x="38" y="50" width="8" height="8" fill="#00E0E0" stroke="#00E0E0" stroke-width="0.1"/>
+  <line x1="52" y1="2" x2="52" y2="201.491" stroke="#0000FF" stroke-width="0.1"/>
+  <line x1="49" y1="2" x2="52" y2="2" stroke="#0000FF" stroke-width="0.1"/>
+  <line x1="52" y1="201.491" x2="55" y2="201.491" stroke="#0000FF" stroke-width="0.1"/>
+</svg>
