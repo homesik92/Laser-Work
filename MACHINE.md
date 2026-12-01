@@ -17,7 +17,7 @@ ask the session owner rather than assuming them. Recorded as D-4.
 | LightBurn device type | **GRBL-M3 (1.1e or earlier)**, connected over USB serial from a Mac |
 | LightBurn version | **2.2.01**, Pro trial; trial ends about **2026-12-18** (licence choice: ROADMAP 0.7) |
 | Working area | **400 × 400 mm** |
-| Origin | _to confirm_ (GRBL lasers usually home to front-left or rear-left) |
+| Origin | **Rear-right** (top-right in LightBurn's Device Settings, 2026-12-01) |
 | Focus | Fixed-focus module, set by height with the supplied focus gauge; focal distance _to confirm_ (Longer lists 50 mm for the 10W module) |
 | Spot size | 0.06 × 0.06 mm (manufacturer's figure) |
 | Maximum speed | 10,000 mm/min (≈167 mm/s) |
@@ -39,6 +39,7 @@ bare metal cutting, or bare glass without a coating or marking spray.
 | --- | --- |
 | Type | Roller rotary, replaces the Y axis |
 | Hook-up | Unplug the Y-axis motor cable from the laser and plug it into the rotary |
+| Where things are in LightBurn 2.x | **Laser Tools → Machine Settings** (the controller's `$` values; needs the laser connected) and **Laser Tools → Rotary Setup** (Cmd+Shift+R, or the rotary icon). On a Mac, Laser Tools is in the menu bar at the top of the screen. *Device Settings* is a different window. `$101` can also be read and set in the Console: `$101` then `$101=56`. |
 | LightBurn | Laser Tools → Rotary Setup: type **Roller**, rotary axis **Y**, roller diameter, object diameter, enable rotary |
 | Installed | Not yet (2026-12-01); first calibration on cardboard tubes |
 | Cable | Y-motor extension cable with **two white plugs** (the black-terminal cable is for other brands' wiring) |
