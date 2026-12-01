@@ -18,7 +18,7 @@ ask the session owner rather than assuming them. Recorded as D-4.
 | LightBurn version | **2.2.01**, Pro trial; trial ends about **2026-12-18** (licence choice: ROADMAP 0.7) |
 | Working area | **400 × 400 mm** |
 | Origin | **Rear-right** (top-right in LightBurn's Device Settings, 2026-12-01) |
-| Focus | Fixed-focus module, set by height with the supplied focus gauge: rest the gauge on the material, lower the module onto it, tighten. The gap is **a few millimetres**, not the "50 mm focal length" in Longer's spec, which is the lens's own focal length inside the module. Gauge thickness: _to measure_. **2026-12-01: a 2" gap on the rotary left cardboard unmarked.** |
+| Focus | Fixed-focus module, set by height with the supplied focus gauge: the gauge is a **2" column measured from a reference point above the laser**, where it fits into the module, so the beam's own gap to the material is much shorter. Used the same way on the bed and on the rotary (session owner, 2026-12-01). |
 | Spot size | 0.06 × 0.06 mm (manufacturer's figure) |
 | Maximum speed | 10,000 mm/min (≈167 mm/s) |
 | Air assist | **None** (2026-11-30). Expect more charring on cut edges and more flare-ups; cutting settings in `MATERIALS.md` are for no air assist until this changes |
