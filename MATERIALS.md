@@ -11,7 +11,7 @@ model, so numbers from the internet are only a starting point for a test grid.
 - **Re-test** rows were proven before a hardware change (`MACHINE.md`, "Changes").
 - A material is only listed once it is confirmed **safe to laser** (`SAFETY.md`).
 
-Units: speed in mm/s (or mm/min, stated in the header if the controller uses it), power in %,
+Units: speed in **mm/min** (this machine's LightBurn setting, `MACHINE.md`), power in %,
 interval in mm (or DPI for images).
 
 ## Cut and score

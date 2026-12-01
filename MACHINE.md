@@ -14,7 +14,7 @@ ask the session owner rather than assuming them. Recorded as D-4.
 | Frame | Open frame, no enclosure: eyewear rated for 450 nm is required (`SAFETY.md`) |
 | Controller | Built-in 32-bit board running **GRBL** |
 | Connections | USB, Wi-Fi, TF (microSD) card for offline jobs; 3.5" touch screen |
-| LightBurn device type | GRBL (manual setup: GRBL → Serial/USB, X 400, Y 400) |
+| LightBurn device type | **GRBL-M3 (1.1e or earlier)**, connected over USB serial from a Mac |
 | LightBurn version | **2.2.01**, Pro trial; trial ends about **2026-12-18** (licence choice: ROADMAP 0.7) |
 | Working area | **400 × 400 mm** |
 | Origin | _to confirm_ (GRBL lasers usually home to front-left or rear-left) |
@@ -25,7 +25,7 @@ ask the session owner rather than assuming them. Recorded as D-4.
 | Fume extraction | **None**; the space is ventilated on two sides (open air, not ducted) |
 | Built-in protection | Flame detection (stops the job and alarms), movement/tilt detection |
 | Camera | _to fill in_ |
-| Speed units in LightBurn | _to choose_: mm/min or mm/s (Edit → Settings). `MATERIALS.md` uses whichever is chosen here: **_to fill in_** |
+| Speed units in LightBurn | **mm/min** (seen in LightBurn, 2026-11-30); `MATERIALS.md` speeds are mm/min |
 
 What a 10 W diode does well: engraving wood, leather, card, slate, anodised aluminium, coated
 metals and painted surfaces; cutting thin wood and plywood (a few mm per pass; thicker takes
