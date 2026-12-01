@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68.000mm" height="173.646mm" viewBox="0 0 68.000 173.646">
+  <!-- Rotary calibration for a 54 mm tube on the roller. Blue = score (Line). -->
+  <!-- 50 x 50 mm square: measure the side that runs around the tube. -->
+  <rect x="2" y="2" width="50" height="50" fill="none" stroke="#0000FF" stroke-width="0.1"/>
+  <!-- One full wrap: 169.646 mm in Y = circumference of a 54 mm tube. Its ends should meet. -->
+  <line x1="62" y1="2" x2="62" y2="171.646" stroke="#0000FF" stroke-width="0.1"/>
+  <!-- Short ticks at each end of the wrap line, so a gap or overlap is easy to see. -->
+  <line x1="59" y1="2" x2="62" y2="2" stroke="#0000FF" stroke-width="0.1"/>
+  <line x1="62" y1="171.646" x2="65" y2="171.646" stroke="#0000FF" stroke-width="0.1"/>
+</svg>

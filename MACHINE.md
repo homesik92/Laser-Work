@@ -44,7 +44,7 @@ bare metal cutting, or bare glass without a coating or marking spray.
 | Installed | Not yet (2026-12-01); first calibration on cardboard tubes |
 | Cable | Y-motor extension cable with **two white plugs** (the black-terminal cable is for other brands' wiring) |
 | Placement | Rollers parallel to the X axis, level, stable, nothing under the rollers |
-| GRBL `$101` (Y steps/mm) | **56.00** with the roller fitted (manual's value). Flat-bed value: _record before changing_ (other owners report 80). **Restore it when the roller comes off.** |
+| GRBL `$101` (Y steps/mm) | **56.00** with the roller fitted (manual's value). **Flat-bed value: 80.000** (read from the controller 2026-12-01). **Restore it when the roller comes off.** |
 | Roller diameter | **18 mm** (manual's value; measure to confirm) |
 | mm per rotation | **56.52** (manual's value: π × 18) |
 | Calibration | Engrave a 50 × 50 mm square, measure the around-the-tube side; new `$101` = 50 × current value ÷ measured length; repeat until accurate (manual's method). Also check a line all the way round meets itself. |
