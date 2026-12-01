@@ -67,9 +67,11 @@ Project folder names are lowercase-with-hyphens: `projects/coaster-set-walnut/`.
   | Image engrave | raster on its own layer | — |
   | Guides, not burned | `#00FF00` green, set to Output off | 03 |
 
-  ⚠ *Unverified: from training data.* LightBurn's palette order and how it maps SVG colours
-  should be confirmed against the current LightBurn docs and the session owner's version, then
-  recorded as a decision.
+  **Verified in LightBurn 2.2.01 (2026-12-01)** by importing test SVGs: `#0000FF` → 01,
+  `#FF0000` → 02, `#00E000` → 03, `#D0D000` → 04, `#FF8000` → 05, `#00E0E0` → 06. Not yet checked:
+  `#000000` → 00 and pure `#00FF00` (use `#00E000` for layer 03 until it is).
+  An imported colour takes the settings that layer already has in the open project, so import
+  into a new project (File → New).
 
 - **Preview** every design as a PNG (`preview.png`) and look at it before calling it done.
 - Strokes for cut/score lines are thin (0.1 mm); LightBurn burns the path, not the stroke width.
