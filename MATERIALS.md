@@ -51,4 +51,5 @@ curved surfaces. Record the object, its diameter and the settings that worked.
 
 | Object | Material / coating | Diameter (mm) | Operation | Speed | Max power % | Interval | Status | Date | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | | | | |
+| Cardboard tube | Brown cardboard | 54 | Line | 3,000 | 10 | — | **Too little** | 2026-12-01 | No mark at all (focus checked with the gauge). |
+| Cardboard tube | Brown cardboard | 54 | Line | 3,000 | 25 | — | Observed | 2026-12-01 | Thin, clearly visible line. Enough for calibration marks. |

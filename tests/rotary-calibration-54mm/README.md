@@ -35,3 +35,5 @@ If the mark is too faint to see, raise power in steps of 5%. Cardboard catches f
 
 | Date | Result | Change for next time |
 | --- | --- | --- |
+| 2026-12-01 | 3,000/10: no mark. | Raise power. |
+| 2026-12-01 | 3,000/25: square and wrap line marked clearly. Measurements pending; the photos suggest the wrap line may not close and may drift along the tube. | Measure; check roller alignment. |
