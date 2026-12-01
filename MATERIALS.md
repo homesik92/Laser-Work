@@ -7,6 +7,7 @@ model, so numbers from the internet are only a starting point for a test grid.
 ## How to use it
 
 - **Proven** rows can be used directly.
+- **Observed** rows come from one real burn, not yet repeated or bracketed by a test grid.
 - **Starting point** rows are untested suggestions; run a test grid first (`tests/`).
 - **Re-test** rows were proven before a hardware change (`MACHINE.md`, "Changes").
 - A material is only listed once it is confirmed **safe to laser** (`SAFETY.md`).
@@ -24,7 +25,12 @@ interval in mm (or DPI for images).
 
 | Material | Operation | Speed | Max power % | Interval / DPI | Scan angle | Bi-directional | Status | Date | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | | | | |
+| Generic wood coaster (species not stated), no air assist | Fill | 2,200 | 45 | 0.1 mm | 0° | default | Observed | 2026-11-30 | Text: crisp, even, dark. |
+| Generic wood coaster | Fill | 5,900 | 30 | 0.1 mm | 0° | default | Observed | 2026-11-30 | Light-medium tone, clean. |
+| Generic wood coaster | Fill | 6,000 | 45 | 0.1 mm | 0° | default | Observed | 2026-11-30 | Medium-dark. |
+| Generic wood coaster | Fill | 6,000 | 50 | 0.1 mm | 0° | default | Observed | 2026-11-30 | Medium-dark, slightly darker than 45%. |
+| Generic wood coaster | Fill | 1,100 | 40 | 0.1 mm | 0° | default | **Too much** | 2026-11-30 | Charred, deep, smoke halo around it. Avoid. |
+| Generic wood coaster | Line | 6,000 | 20 | — | — | — | **Too little** | 2026-11-30 | Broken, dotted line. |
 
 ## Image engrave
 
