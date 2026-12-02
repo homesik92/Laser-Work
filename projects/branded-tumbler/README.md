@@ -29,6 +29,25 @@ kept exactly.
 | --- | --- | --- | --- |
 | 2026-12-02 | Coated aluminium bottle, 63.5 mm wide logo | Fill 3,000 mm/min, 50%, 1 pass, 0.1 mm interval; rotary on, mirror on, top toward the left | Upright, the right way round, well placed. The gaps between the squares and the loop lines came out narrower than drawn, so the squares look heavy; the letters look thin and the tagline faint next to a printed cup. Likely bleed (engraving spreading past its edges) plus low silver-on-lime contrast. |
 
+## Artwork versions (files on the session owner's computer)
+
+| File | Change | Outlines |
+| --- | --- | --- |
+| `…-63.5mm-clean.svg` | Flattened from the original `.ai`, slivers removed | 85 |
+| `…-63.5mm-comp1.svg` | For ~0.1 mm bleed: squares inset 0.10 mm per edge (gaps back to ~1.0 mm); tagline outset 0.05 mm per edge (strokes ~0.25 → ~0.35 mm); wordmark unchanged | 73 |
+
+Measured at 63.5 mm wide: gaps between the squares ≈ 1.0 mm; loop lines mostly over 0.6 mm;
+wordmark strokes 0.7–0.86 mm; tagline strokes 0.20–0.26 mm (at the laser's limit, hence faint).
+
+## Settings for the next rehearsal (bottle, comp1)
+
+| What | Value |
+| --- | --- |
+| `$101` | 64.1 |
+| Rotary Setup | Roller · Enable on · Mirror on · Y · 56.52 · 18 mm · object 73.3 mm; closed with OK |
+| Layer 02 | Fill · 3,000 mm/min · **40%** · 1 pass · interval **0.08** mm |
+| Placement | Rotated 90°, top toward the left · Start From Current Position · job origin centre |
+
 ## Plan
 
 1. Orientation test (`tests/rotary-orientation-F/`) on the bottle.
