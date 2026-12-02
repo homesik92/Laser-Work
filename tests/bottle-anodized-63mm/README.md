@@ -3,7 +3,7 @@
 | | |
 | --- | --- |
 | Status | ◑ ready to test |
-| Object | Sold as 2.5"; actually **2 13/16" (71.4 mm)** at the base. Shiny lime-green aluminium water bottle, probably anodized (or metallic paint); straight section only |
+| Object | Sold as 2.5"; actually **9 1/16" (230.2 mm) round** by paper strip (73.3 mm diameter); straight section **7.25" (184 mm)** tall, tapered at both ends. Shiny lime-green aluminium water bottle, probably anodized (or metallic paint); straight section only |
 | Purpose | Confirm the roller's `$101`=64.1 on a heavy cylinder; see what power removes this coating cleanly |
 | Size | 57 mm along the bottle; the wrap goes all the way round |
 
@@ -36,4 +36,4 @@ colour landed on a different layer, set that layer from the table by its shape.
 | Date | Result | Change for next time |
 | --- | --- | --- |
 | 2026-12-01 | Empty bottle, `$101`=64.1: wrap line 1 1/4" short. Ladder 30–50% left tan squares; 20% barely marked. | Weight the bottle. |
-| 2026-12-02 | Filled with water: wrap line 1 1/8" short. Ladder landed on the black print, which came off to silver-grey. | The bottle is **2 13/16" (71.4 mm)**, not the 2.5" it is sold as: a 224.4 mm circumference, so the 199.5 mm line should fall about 1" short. Measured 1 1/8": the roller is within about 2%. **`$101`=64.1 confirmed.** |
+| 2026-12-02 | Filled with water: wrap line 1 1/8" short. Ladder landed on the black print, which came off to silver-grey. | The bottle is **2 13/16" (71.4 mm)**, not the 2.5" it is sold as: a 224.4 mm circumference, so the 199.5 mm line should fall about 1" short. Paper-strip circumference 9 1/16" (230.2 mm) predicts 1.21" short; measured 1 1/8": the roller is within about 1%. **`$101`=64.1 confirmed.** |
