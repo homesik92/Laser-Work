@@ -23,6 +23,15 @@ ignores paint order, so the file is flattened to one tone first:
 Work from the original artwork, not from a PNG or a re-export, so the designer's geometry is
 kept exactly.
 
+## Final design direction (from the brand owner, 2026-12-02)
+
+- **Side A:** the four-square symbol with its loop, without the wordmark.
+- **Side B, opposite:** the wordmark, turned 90° (running up the cup) and larger.
+
+Brand rules that apply: the four squares are never separated and never shown without the loop;
+the wordmark only ever comes from the official artwork, never retyped. Open: tagline on side B or
+not, reading direction, sizes (need the tumbler's dimensions), handle or none.
+
 ## Rehearsal results
 
 | Date | Object | Settings | Result |
@@ -34,7 +43,8 @@ kept exactly.
 | File | Change | Outlines |
 | --- | --- | --- |
 | `…-63.5mm-clean.svg` | Flattened from the original `.ai`, slivers removed | 85 |
-| `…-63.5mm-comp1.svg` | For ~0.1 mm bleed: squares inset 0.10 mm per edge (gaps back to ~1.0 mm); tagline outset 0.05 mm per edge (strokes ~0.25 → ~0.35 mm); wordmark unchanged | 73 |
+| `…-63.5mm-comp1.svg` | **Withdrawn**: dropped the "l" and the "k" stem (pieces that started beside the squares were assigned to no group) | 73 |
+| `…-63.5mm-comp1b.svg` | For ~0.1 mm bleed: squares inset 0.10 mm per edge (gaps back to ~1.0 mm); tagline outset 0.05 mm per edge (strokes ~0.25 → ~0.35 mm); wordmark unchanged | 73 |
 
 Measured at 63.5 mm wide: gaps between the squares ≈ 1.0 mm; loop lines mostly over 0.6 mm;
 wordmark strokes 0.7–0.86 mm; tagline strokes 0.20–0.26 mm (at the laser's limit, hence faint).
@@ -46,6 +56,7 @@ wordmark strokes 0.7–0.86 mm; tagline strokes 0.20–0.26 mm (at the laser's l
 | `$101` | 64.1 |
 | Rotary Setup | Roller · Enable on · Mirror on · Y · 56.52 · 18 mm · object 73.3 mm; closed with OK |
 | Layer 02 | Fill · 3,000 mm/min · **40%** · 1 pass · interval **0.08** mm |
+| File | `…-63.5mm-comp1b.svg` (75 objects) |
 | Placement | Rotated 90°, top toward the left · Start From Current Position · job origin centre |
 
 ## Plan
