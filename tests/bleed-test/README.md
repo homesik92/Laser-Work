@@ -37,3 +37,4 @@ frame, is enough. Bleed per edge is roughly half the narrowest gap that closed.
 
 | Date | Object | Row powers | Narrowest open gap (B / D) | Thinnest bar (A / C) | Notes |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | Coated aluminium bottle, 3,000 mm/min, 0.08 mm interval, rotated top-left | Two of three rows found (35/40/50%; which two not yet confirmed) | 0.2 mm just open in one row, closed in the other; 0.3 mm and wider open in both directions | 0.2 mm marks, faintly, in both directions | **Bleed ≈ 0.1 mm per edge** on this coating; little difference between the two rows. Read from photos with a printed scrap beside the pattern for the camera to focus on. |

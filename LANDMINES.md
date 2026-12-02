@@ -26,6 +26,7 @@ one is found. The full story behind each is in `MACHINE.md`, `DECISIONS.md` or t
 | **The size an object is sold as is wrong** | A bottle sold as 2.5" was 2.88"; its wrap line fell 1 1/8" short and looked like a calibration fault. | Measure the **circumference with a paper strip**, never the diameter across, never the label. |
 | **Mirror Output to Rotary only works with rotary on** | With rotary off, the "mirror on" switch did nothing and the test came out backwards. | Enable Rotary **and** Mirror. |
 | **Which way to rotate the design** | Unrotated it went on sideways; rotated top-right it went on upside down. | Cap (object's top) on the **right**, mirror on: rotate the design 90° with **its top toward the LEFT of the screen**. Prove it with the "F" test (`tests/rotary-orientation-F/`) on any new set-up. |
+| **Phone cameras won't focus on a plain shiny cylinder** | Close photos of fine test patterns come out blurred. | Lay a scrap of printed paper next to the pattern for the camera to focus on. |
 | **Symmetric test shapes hide mirroring** | Squares and lines looked fine while the set-up was mirrored. | Use an asymmetric shape (the "F") before any real design. |
 
 ## Laser and materials

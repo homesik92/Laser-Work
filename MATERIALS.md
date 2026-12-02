@@ -32,6 +32,12 @@ interval in mm (or DPI for images).
 | Generic wood coaster | Fill | 1,100 | 40 | 0.1 mm | 0° | default | **Too much** | 2026-11-30 | Charred, deep, smoke halo around it. Avoid. |
 | Generic wood coaster | Line | 6,000 | 20 | — | — | — | **Too little** | 2026-11-30 | Broken, dotted line. |
 
+## Bleed (how far engraving spreads past its edges)
+
+| Material | Settings | Bleed per edge | Thinnest line that marks | Date | Source |
+| --- | --- | --- | --- | --- | --- |
+| Coated aluminium bottle (rotary) | Fill 3,000 mm/min, 35–50%, 0.08 mm | ≈ 0.1 mm | 0.2 mm (faint) | 2026-12-02 | `tests/bleed-test/` |
+
 ## Image engrave
 
 | Material | Dither mode | DPI | Speed | Max power % | Min power % | Image prep | Status | Date | Notes |
