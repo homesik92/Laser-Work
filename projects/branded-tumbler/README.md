@@ -23,6 +23,13 @@ ignores paint order, so the file is flattened to one tone first:
 Work from the original artwork, not from a PNG or a re-export, so the designer's geometry is
 kept exactly.
 
+## Practice mugs (smaller than the final tumblers)
+
+| Mug | Use | Height | Straight section | Circumference | Diameter (from circumference) | Ends |
+| --- | --- | --- | --- | --- | --- | --- |
+| Purple, powder-coated | Coating tests (ladder, bleed) | 9" | ≈ 7.5" (190 mm) | **11 7/8" (301.6 mm)** | 96.0 mm (3.78") | Rounded: 7/8" top, 11/16" bottom |
+| Black | Prototype of the two-sided design | — | — | — | — | — |
+
 ## Final design direction (from the brand owner, 2026-12-02)
 
 - **Side A:** the four-square symbol with its loop, without the wordmark.

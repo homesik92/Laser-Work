@@ -1,0 +1,32 @@
+# Powder-coat removal ladder
+
+| | |
+| --- | --- |
+| Status | ◑ ready to test |
+| Purpose | Find the lowest power that removes powder coat cleanly to bare steel |
+| Size | 61.5 × 10 mm: five 8 mm squares in a row, plus a small start marker |
+| Placement | **Not rotated**: the row runs along the object, so the roller barely turns (safe with a handle) |
+
+## Settings (starting points, not proven)
+
+All Fill, 2,500 mm/min, interval 0.08 mm, 1 pass. The start marker is on layer 02.
+
+| Layer | Square | Power |
+| --- | --- | --- |
+| 02 red | 1 (next to the marker) | 50% |
+| 03 green | 2 | 65% |
+| 04 yellow | 3 | 80% |
+| 05 orange | 4 | 90% |
+| 06 cyan | 5 | 100% |
+
+## Reading the result
+
+For each square: is the colour **fully** gone (bright, even steel), or is there a haze or
+speckle of coating left? Wipe it with a damp cloth first: loose residue can look like
+unremoved coating. The lowest clean square is the setting to build on; if none is clean, the
+next test is slower speed or two passes.
+
+## Test burns
+
+| Date | Object | Result | Next |
+| --- | --- | --- | --- |
