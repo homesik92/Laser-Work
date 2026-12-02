@@ -12,7 +12,7 @@ Deferred work and ideas are tracked as **GitHub issues**, not in this file.
 | 0.2 | Project owner corrects `SEED.md` | ☐ |
 | 0.3 | Fill in `MACHINE.md`: model and rotary recorded (D-4); focus distance, origin, air assist, extraction, speed units still to confirm; LightBurn 2.2.01 recorded; no air assist or extraction | ◐ |
 | 0.7 | Buy a LightBurn licence before the trial ends (~2026-12-18). **Core** covers GRBL machines like the RAY5; Pro adds DSP and galvo controllers the RAY5 doesn't use. Session owner's purchase | ☐ |
-| 0.6 | Calibrate the rotary: roller diameter, steps per rotation, a test wrap that meets itself. `$101` 64.1, within about 1%; confirm on the next cylinder | ◐ |
+| 0.6 | Calibrate the rotary: roller diameter, steps per rotation, a test wrap that meets itself. `$101` 64.1: within 2% on a weighted cardboard tube and on a water-filled bottle | ☑ |
 | 0.4 | Confirm the layer colour convention against the current LightBurn docs and the installed version; record it as a decision. Layers 01–06 verified by import (CLAUDE.md); 00 and guide green still to check | ◐ |
 | 0.5 | Turn on branch protection for `main` (session owner, in GitHub settings) | ☐ |
 

@@ -4,6 +4,7 @@ One row per session, newest at the top.
 
 | Date | Session | Outcome |
 | --- | --- | --- |
+| 2026-12-02 | Rotary confirmed on a bottle | A water-filled aluminium bottle's wrap fell 1 1/8" short because the bottle is 2 13/16", not the 2.5" it is sold as; corrected for that, the roller is within 2%. `$101`=64.1 confirmed (ROADMAP 0.6). |
 | 2026-12-01 | Rotary calibrated on cardboard | Manual's `$101`=56 turned the roller 86% as far as it should; a light tube also slipped. With the tube weighted, 65.3 overran a full wrap by 1/8"; fine-tuned to 64.1. Flat-bed value stays 80. |
 | 2026-12-01 | Roller set up in LightBurn | Flat-bed `$101` read as 80, set to 56 for the roller; Rotary Setup entered (roller 18 mm, 56.52 mm/rotation). Calibration file drawn for a 54 mm cardboard tube (`tests/rotary-calibration-54mm/`). |
 | 2026-12-01 | First logo burn read back | The session owner's flat logo test on a generic wood coaster, read from its LightBurn file: six observed settings recorded in `MATERIALS.md`. The charred square was on a leftover layer at 1,100 mm/min. Tumbler confirmed powder-coated. |

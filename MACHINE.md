@@ -47,6 +47,7 @@ bare metal cutting, or bare glass without a coating or marking spray.
 | GRBL `$101` (Y steps/mm) | **64.1 with this roller fitted** (calibrated 2026-12-01 on a weighted 54 mm tube: 65.3 gave a 1/8" overrun on a full wrap). The V1.0 manual's 56.00 turned the roller only 86% as far, so this newer roller differs from that manual. **Flat-bed value: 80.000** (read from the controller 2026-12-01). **Restore it when the roller comes off.** |
 | Roller diameter | **18 mm** (manual's value; measure to confirm) |
 | mm per rotation | **56.52** (manual's value: π × 18) |
+| Measuring objects | **Measure the circumference with a paper strip** wrapped round the object, not the diameter across it, and never trust the size it is sold as: a bottle sold as 2.5" measured 2 13/16". Heavy or water-filled objects don't slip; light ones need weight inside. |
 | Calibration | Engrave a 50 × 50 mm square, measure the around-the-tube side; new `$101` = 50 × current value ÷ measured length; repeat until accurate (manual's method). Also check a line all the way round meets itself. |
 | Maximum object diameter / length | _to fill in_ |
 | Notes | GRBL's Y max-travel limit can stop a long rotary job with an error; LightBurn's docs cover this. |
