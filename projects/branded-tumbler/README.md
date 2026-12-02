@@ -14,7 +14,11 @@ ignores paint order, so the file is flattened to one tone first:
 1. Open the original `.ai` as a PDF and export it to SVG with `pdftocairo -svg`, which also
    turns live text (the tagline) into outlines.
 2. Walk the shapes in paint order: union every coloured shape, subtract every white one.
-3. Scale to the finished width and write one even-odd filled path on a single layer.
+3. **Remove slivers**: drop every polygon and hole under 0.01 mm² (below the laser's spot). The
+   subtraction leaves zero-area pieces lying exactly on real outlines; LightBurn reports them as
+   duplicate shapes, and in Fill mode a duplicate cancels the area it covers. Check that no two
+   outlines lie within 0.05 mm of each other.
+4. Scale to the finished width and write one even-odd filled path on a single layer.
 
 Work from the original artwork, not from a PNG or a re-export, so the designer's geometry is
 kept exactly.
