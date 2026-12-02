@@ -19,3 +19,5 @@ it somewhere that doesn't matter, then stand the object upright and read it.
 
 | Date | Object | Rotation used | Result |
 | --- | --- | --- | --- |
+| 2026-12-02 | Bottle, cap right | None; rotary mode was off | Sideways and backwards. Rotary Setup had reverted; mirror only works with rotary on. |
+| 2026-12-02 | Bottle, cap right | Top toward the right of the screen; rotary on, mirror on | Reads the right way round, but upside down. **Rule: top toward the left.** Layer 02 had 2 passes by default; set 1. |
