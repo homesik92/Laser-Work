@@ -29,7 +29,7 @@ Deferred work and ideas are tracked as **GitHub issues**, not in this file.
 
 | # | Project | Material | Status |
 | --- | --- | --- | --- |
-| 2.1 | _to choose_ | | ☐ |
+| 2.1 | Branded tumbler (`projects/branded-tumbler/`): rehearsal on a bottle, then the tumbler | Powder-coated steel | ◐ |
 
 ## Phase 3: Templates
 
