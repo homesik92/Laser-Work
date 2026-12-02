@@ -28,7 +28,7 @@ kept exactly.
 | Mug | Use | Height | Straight section | Circumference | Diameter (from circumference) | Ends |
 | --- | --- | --- | --- | --- | --- | --- |
 | Purple, powder-coated | Coating tests (ladder, bleed) | 9" | ≈ 7.5" (190 mm) | **11 7/8" (301.6 mm)** | 96.0 mm (3.78") | Rounded: 7/8" top, 11/16" bottom |
-| Black | Prototype of the two-sided design | — | — | — | — | — |
+| Black | Prototype of the two-sided design | 8 3/8" | ≈ 6.5" (165 mm) | **9 15/16" (252.4 mm)** | 80.3 mm (3.16"); far side 126.2 mm round | Rounded: 1 3/4" top, 1/8" bottom |
 
 ## Final design direction (from the brand owner, 2026-12-02)
 
@@ -38,6 +38,15 @@ kept exactly.
 Brand rules that apply: the four squares are never separated and never shown without the loop;
 the wordmark only ever comes from the official artwork, never retyped. Open: tagline on side B or
 not, reading direction, sizes (need the tumbler's dimensions), handle or none.
+
+## Prototype draft (black mug), 2026-12-02
+
+Files on the session owner's computer: `proto-black-symbol-57mm.svg` (symbol, 2.25" wide,
+58 objects) and `proto-black-wordmark-114mm.svg` (wordmark only, reads bottom to top, 4.5"
+long, 12 objects). Drawn upright; rotate top-left as usual. No bleed compensation until the
+purple mug's coating has been tested. Placement: burn one, then jog **126.2 mm** in Y (half the
+circumference) and burn the other, so they land exactly opposite. Defaults to confirm: no
+tagline, bottom-to-top, sizes.
 
 ## Rehearsal results
 
