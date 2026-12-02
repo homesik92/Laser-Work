@@ -11,4 +11,5 @@ indexed yet.
 | Laser safety: who starts a job | D-3 |
 | Layer colour convention | CLAUDE.md (01–06 verified in 2.2.01; ROADMAP 0.4) |
 | Machine and rotary | D-4 (`MACHINE.md`) |
+| Settings source of truth; checking before every job | D-5 (`PREFLIGHT.md`) |
 | Machine hardware changes | none yet (`MACHINE.md`, "Changes") |

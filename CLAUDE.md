@@ -10,7 +10,9 @@ Read in this order:
 2. **[MACHINE.md](MACHINE.md)**: what the laser is and what it can do. Until it is filled in,
    ask the session owner rather than assuming a laser type, wattage or bed size.
 3. **[MATERIALS.md](MATERIALS.md)**: the settings record. Use proven rows; anything else is a test.
-4. **[ROADMAP.md](ROADMAP.md)**: what's next. **[DECISIONS-INDEX.md](DECISIONS-INDEX.md)** to find
+4. **[PREFLIGHT.md](PREFLIGHT.md)**: the check before every job. LightBurn's saved settings
+   are not trusted (D-5); hand the session owner the values to check against.
+5. **[ROADMAP.md](ROADMAP.md)**: what's next. **[DECISIONS-INDEX.md](DECISIONS-INDEX.md)** to find
    the decisions that govern what you're about to touch.
 
 The working methodology is vendored at `.claude/skills/dev-workflow/`. Invoke it before any

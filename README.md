@@ -10,6 +10,7 @@ been proven on the machine.
 | --- | --- |
 | [SAFETY.md](SAFETY.md) | Laser safety rules and the materials that must never be lasered. |
 | [MACHINE.md](MACHINE.md) | The laser's specifications and quirks. |
+| [PREFLIGHT.md](PREFLIGHT.md) | The check before every job. |
 | [MATERIALS.md](MATERIALS.md) | Proven speed, power and pass settings by material and thickness. |
 | [ROADMAP.md](ROADMAP.md) | What's planned and where each piece stands. |
 | `projects/` | One folder per piece: source SVG, LightBurn `.lbrn2` file, preview, notes. |
