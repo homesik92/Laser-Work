@@ -45,6 +45,8 @@ bare metal cutting, or bare glass without a coating or marking spray.
 | Cable | Y-motor extension cable with **two white plugs** (the black-terminal cable is for other brands' wiring) |
 | Placement | Rollers parallel to the X axis, level, stable, nothing under the rollers |
 | GRBL `$101` (Y steps/mm) | **64.1 with this roller fitted** (calibrated 2026-12-01 on a weighted 54 mm tube: 65.3 gave a 1/8" overrun on a full wrap). The V1.0 manual's 56.00 turned the roller only 86% as far, so this newer roller differs from that manual. **Flat-bed value: 80.000** (read from the controller 2026-12-01). **Restore it when the roller comes off.** |
+| Mirror Output to Rotary | **On.** The roller turns opposite to the bed's Y, so without it rotary jobs come out mirrored (found with the "F" test, 2026-12-02). |
+| Check before every rotary job | Rotary Setup once reverted to its defaults (Chuck, rotary off, 360 mm per rotation), probably with the LightBurn update. Re-check Roller, Enable Rotary, Y axis, 56.52, 18 mm and Mirror before each rotary job; consider Device Settings → Basic Settings → *Save/Load Rotary Settings with Project Files*. |
 | Roller diameter | **18 mm** (manual's value; measure to confirm) |
 | mm per rotation | **56.52** (manual's value: π × 18) |
 | Measuring objects | **Measure the circumference with a paper strip** wrapped round the object, not the diameter across it, and never trust the size it is sold as: a bottle sold as 2.5" measured 2 13/16". Heavy or water-filled objects don't slip; light ones need weight inside. |
