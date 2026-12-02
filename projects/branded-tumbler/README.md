@@ -23,6 +23,12 @@ ignores paint order, so the file is flattened to one tone first:
 Work from the original artwork, not from a PNG or a re-export, so the designer's geometry is
 kept exactly.
 
+## Rehearsal results
+
+| Date | Object | Settings | Result |
+| --- | --- | --- | --- |
+| 2026-12-02 | Coated aluminium bottle, 63.5 mm wide logo | Fill 3,000 mm/min, 50%, 1 pass, 0.1 mm interval; rotary on, mirror on, top toward the left | Upright, the right way round, well placed. The gaps between the squares and the loop lines came out narrower than drawn, so the squares look heavy; the letters look thin and the tagline faint next to a printed cup. Likely bleed (engraving spreading past its edges) plus low silver-on-lime contrast. |
+
 ## Plan
 
 1. Orientation test (`tests/rotary-orientation-F/`) on the bottle.
