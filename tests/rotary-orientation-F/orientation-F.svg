@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8mm" height="12mm" viewBox="0 0 8 12">
+  <!-- Rotary orientation test: an "F". Rotate it exactly as the design will be rotated; it should read correctly with the object standing upright. Red = layer 02, Fill. -->
+  <path fill="#FF0000" d="M 1 1 H 7 V 2.5 H 2.5 V 5.25 H 5.5 V 6.75 H 2.5 V 11 H 1 Z"/>
+</svg>
