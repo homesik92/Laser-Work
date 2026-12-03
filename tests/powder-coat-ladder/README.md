@@ -31,3 +31,4 @@ next test is slower speed or two passes.
 | Date | Object | Result | Next |
 | --- | --- | --- | --- |
 | 2026-12-02 | Lime Hydro Cell mug, 92.0 mm | All five squares sharp-edged but **dark grey/black, not bright steel**. 50% and 65% show darker bands at two opposite edges; 80–100% look the same. | Wipe/clean test (soot or not?); check `$I`/`$32` and overscan; then a second-pass or slower test if it stays dark. |
+| 2026-12-02 | Same mug, beside the first; new **GRBL (dynamic power)** device | No visible end-of-line bands on the low squares. 90–100% show a bronze, metallic sheen; a bright ledge along square edges suggests the coating is removed down to metal. Still dark overall. | Cleaning test, then a second pass if needed. |
