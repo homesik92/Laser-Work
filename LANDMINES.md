@@ -39,6 +39,7 @@ one is found. The full story behind each is in `MACHINE.md`, `DECISIONS.md` or t
 | **The focus gauge's 2" is not the beam gap** | Mistaken for a 2" laser-to-material gap. | The 2" gauge is measured from a reference above the module; the real gap is much shorter. Use the gauge as designed. |
 | **Slow fills char wood** | 1,100 mm/min fill charred and smoke-stained a coaster. | Fills on wood around 6,000 mm/min; text slower. Masking tape stops smoke staining. |
 | **No air assist** | Cut edges char; slow multi-pass cuts are where flare-ups start. | More fast passes rather than fewer slow ones; stay with the machine. |
+| **Powder coat may not come off bright on a diode** | On a lime Hydro Cell mug, every power from 50 to 100% left a dark bronze square, and Bar Keepers Friend didn't lighten it. | Don't assume bright steel. Test the actual product: faster speeds with more passes and crosshatch give less heat per pass. |
 | **Shading by power doesn't carry to powder coat** | Coating comes off or it doesn't; low power looks patchy. | One tone, or shading by pattern, tested on the real coating. |
 | **A substitute coating is not the real one** | Anodized or painted aluminium strips far more easily than powder coat. | Test settings on the actual product's coating (a tumbler's base). |
 

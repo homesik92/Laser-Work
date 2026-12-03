@@ -32,3 +32,14 @@ next test is slower speed or two passes.
 | --- | --- | --- | --- |
 | 2026-12-02 | Lime Hydro Cell mug, 92.0 mm | All five squares sharp-edged but **dark grey/black, not bright steel**. 50% and 65% show darker bands at two opposite edges; 80–100% look the same. | Wipe/clean test (soot or not?); check `$I`/`$32` and overscan; then a second-pass or slower test if it stays dark. |
 | 2026-12-02 | Same mug, beside the first; new **GRBL (dynamic power)** device | No visible end-of-line bands on the low squares. 90–100% show a bronze, metallic sheen; a bright ledge along square edges suggests the coating is removed down to metal. Still dark overall. | Cleaning test, then a second pass if needed. |
+| 2026-12-02 | Same mug | **Scrubbed the 90% square with Bar Keepers Friend: no change**, still dark bronze like 100%. Not soot: the steel is heat-tinted, or a dark layer under the colour coat remains. | Same file re-used with new settings: faster, more passes, crosshatch (below). And one square on the black mug. |
+
+### Run 3 settings (same file, new layer settings)
+
+| Layer | Speed | Power | Passes | Other |
+| --- | --- | --- | --- | --- |
+| 02 | 2,500 | 100% | 2 | |
+| 03 | 4,000 | 100% | 2 | |
+| 04 | 6,000 | 100% | 2 | |
+| 05 | 6,000 | 100% | 3 | |
+| 06 | 2,500 | 100% | 1 | Crosshatch on |
