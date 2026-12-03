@@ -53,6 +53,8 @@ bare metal cutting, or bare glass without a coating or marking spray.
 | Measuring objects | **Measure the circumference with a paper strip** wrapped round the object, not the diameter across it, and never trust the size it is sold as: a bottle sold as 2.5" measured 2 13/16". Heavy or water-filled objects don't slip; light ones need weight inside. |
 | Calibration | Engrave a 50 × 50 mm square, measure the around-the-tube side; new `$101` = 50 × current value ÷ measured length; repeat until accurate (manual's method). Also check a line all the way round meets itself. |
 | Maximum object diameter / length | _to fill in_ |
+| Frame raised (2026-12-02) | The laser frame now stands on added height so a 3.6" mug fits under the head. No setting changes. **Flat-bed work now needs the material raised to match, or the frame lowered again**, then refocusing. |
+| Roller spacing | Adjustable; widened for mugs (2026-12-02). Spacing doesn't change `$101` or Rotary Setup: on a roller, the object's surface moves as far as the roller's surface whatever the spacing. It does change how high the object sits, so refocus every time. |
 | Notes | GRBL's Y max-travel limit can stop a long rotary job with an error; LightBurn's docs cover this. |
 
 Sources: Longer's RAY5 10W product page; the LONGER RAY5 Rotary Roller User Manual V1.0 (manualslib.com/manual/3046665); LightBurn's GCode rotary
