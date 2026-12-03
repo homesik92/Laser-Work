@@ -42,8 +42,12 @@ kept exactly.
 - **Side B, opposite:** the wordmark, turned 90° (running up the cup) and larger.
 
 Brand rules that apply: the four squares are never separated and never shown without the loop;
-the wordmark only ever comes from the official artwork, never retyped. Open: tagline on side B or
-not, reading direction, sizes (need the tumbler's dimensions), handle or none.
+the wordmark only ever comes from the official artwork, never retyped.
+
+Settled 2026-12-02 (session owner): **no tagline**; the wordmark reads **bottom to top**; the
+mug has **no handle**, so the wordmark goes exactly opposite the symbol by a half-turn jog
+(140.5 mm on the olive mug). Sizes: two options shown at scale (A: 2.25" symbol / 4.5"
+wordmark; B: 2.5" / 5"), awaiting a choice.
 
 ## Olive mug coating (the product)
 
