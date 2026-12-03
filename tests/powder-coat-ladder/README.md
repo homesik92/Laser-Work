@@ -34,6 +34,12 @@ next test is slower speed or two passes.
 | 2026-12-02 | Same mug, beside the first; new **GRBL (dynamic power)** device | No visible end-of-line bands on the low squares. 90–100% show a bronze, metallic sheen; a bright ledge along square edges suggests the coating is removed down to metal. Still dark overall. | Cleaning test, then a second pass if needed. |
 | 2026-12-02 | Same mug | **Scrubbed the 90% square with Bar Keepers Friend: no change**, still dark bronze like 100%. Not soot: the steel is heat-tinted, or a dark layer under the colour coat remains. | Same file re-used with new settings: faster, more passes, crosshatch (below). And one square on the black mug. |
 
+### Run 3 result (2026-12-02)
+
+- **6,000 mm/min, 100%, 3 passes (layer 05): the most metallic, reflective square so far**: lighter, silvery-bronze, catching the light like metal.
+- 2,500 ×2, 4,000 ×2, 6,000 ×2: still dark.
+- **Registration errors**: the crosshatch square (06) has a sheared extra slab hanging off one side, and the 2-pass square (02) has an extra sliver. The mug moved between passes; crosshatch makes the roller swing back and forth for every line, which is where it slips most.
+
 ### Run 3 settings (same file, new layer settings)
 
 | Layer | Speed | Power | Passes | Other |
