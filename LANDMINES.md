@@ -34,6 +34,7 @@ one is found. The full story behind each is in `MACHINE.md`, `DECISIONS.md` or t
 
 | Landmine | What happens | Do this |
 | --- | --- | --- |
+| **Darker bands at the ends of scan lines** | On a power ladder, the low-power squares had darker bands along two opposite edges: the head slows to turn round there, and with the GRBL-M3 (constant power) device it keeps full power while slow. | Add overscan to the layer, or (if the firmware is GRBL 1.1f+ with `$32=1`) use LightBurn's GRBL device type, which scales power with speed (M4). |
 | **Below the diode's threshold** | 10% at 3,000 mm/min left no mark at all on cardboard. | Start tests at 20–25% and work down. |
 | **The focus gauge's 2" is not the beam gap** | Mistaken for a 2" laser-to-material gap. | The 2" gauge is measured from a reference above the module; the real gap is much shorter. Use the gauge as designed. |
 | **Slow fills char wood** | 1,100 mm/min fill charred and smoke-stained a coaster. | Fills on wood around 6,000 mm/min; text slower. Masking tape stops smoke staining. |

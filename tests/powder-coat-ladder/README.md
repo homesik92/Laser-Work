@@ -30,3 +30,4 @@ next test is slower speed or two passes.
 
 | Date | Object | Result | Next |
 | --- | --- | --- | --- |
+| 2026-12-02 | Lime Hydro Cell mug, 92.0 mm | All five squares sharp-edged but **dark grey/black, not bright steel**. 50% and 65% show darker bands at two opposite edges; 80–100% look the same. | Wipe/clean test (soot or not?); check `$I`/`$32` and overscan; then a second-pass or slower test if it stays dark. |
