@@ -45,6 +45,13 @@ Brand rules that apply: the four squares are never separated and never shown wit
 the wordmark only ever comes from the official artwork, never retyped. Open: tagline on side B or
 not, reading direction, sizes (need the tumbler's dimensions), handle or none.
 
+## Olive mug coating (the product)
+
+**8,000 mm/min, 100%, 4 passes, 0.08 mm, Fill** gives a clean light steel grey (2026-12-02).
+Faster with more passes comes out lighter: 6,000 ×4 medium grey, 6,000 ×3 darker. Weight the mug
+for every multi-pass job. The machine's top speed is 10,000 mm/min, so there is a little room left
+in the same direction.
+
 ## Prototype draft (black mug), 2026-12-02
 
 Files on the session owner's computer: `proto-black-symbol-57mm-v2.svg` (symbol, 2.25" wide,

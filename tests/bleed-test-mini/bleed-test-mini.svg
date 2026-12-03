@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32.60mm" height="10.80mm" viewBox="0 0 32.60 10.80">
+  <!-- Mini bleed test, one layer (02, Fill). Left to right: start marker; A bars 0.2/0.3/0.5/0.8/1.0 mm (thinnest first);
+       B six 1.5 mm segments with gaps 0.2-1.0 mm (narrowest first); D six 1 mm segments stacked with gaps 0.2-1.0 mm (narrowest at top). -->
+  <rect x="1.000" y="1.000" width="0.800" height="0.800" fill="#FF0000"/>
+  <rect x="3.000" y="1.000" width="0.200" height="6.000" fill="#FF0000"/>
+  <rect x="4.200" y="1.000" width="0.300" height="6.000" fill="#FF0000"/>
+  <rect x="5.500" y="1.000" width="0.500" height="6.000" fill="#FF0000"/>
+  <rect x="7.000" y="1.000" width="0.800" height="6.000" fill="#FF0000"/>
+  <rect x="8.800" y="1.000" width="1.000" height="6.000" fill="#FF0000"/>
+  <rect x="12.300" y="1.000" width="1.500" height="6.000" fill="#FF0000"/>
+  <rect x="14.000" y="1.000" width="1.500" height="6.000" fill="#FF0000"/>
+  <rect x="15.800" y="1.000" width="1.500" height="6.000" fill="#FF0000"/>
+  <rect x="17.800" y="1.000" width="1.500" height="6.000" fill="#FF0000"/>
+  <rect x="20.100" y="1.000" width="1.500" height="6.000" fill="#FF0000"/>
+  <rect x="22.600" y="1.000" width="1.500" height="6.000" fill="#FF0000"/>
+  <rect x="25.600" y="1.000" width="6.000" height="1.000" fill="#FF0000"/>
+  <rect x="25.600" y="2.200" width="6.000" height="1.000" fill="#FF0000"/>
+  <rect x="25.600" y="3.500" width="6.000" height="1.000" fill="#FF0000"/>
+  <rect x="25.600" y="5.000" width="6.000" height="1.000" fill="#FF0000"/>
+  <rect x="25.600" y="6.800" width="6.000" height="1.000" fill="#FF0000"/>
+  <rect x="25.600" y="8.800" width="6.000" height="1.000" fill="#FF0000"/>
+</svg>

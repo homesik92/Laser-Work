@@ -31,6 +31,10 @@ interval in mm (or DPI for images).
 | Generic wood coaster | Fill | 6,000 | 50 | 0.1 mm | 0° | default | Observed | 2026-11-30 | Medium-dark, slightly darker than 45%. |
 | Generic wood coaster | Fill | 1,100 | 40 | 0.1 mm | 0° | default | **Too much** | 2026-11-30 | Charred, deep, smoke halo around it. Avoid. |
 | Generic wood coaster | Line | 6,000 | 20 | — | — | — | **Too little** | 2026-11-30 | Broken, dotted line. |
+| Olive powder-coated steel mug (final product), rotary | Fill, **4 passes** | **8,000** | **100** | 0.08 mm | — | yes | **Observed: best** | 2026-12-02 | Lightest: clean light steel grey, crisp edges. GRBL (dynamic power) device; mug weighted. |
+| Olive powder-coated mug | Fill, 4 passes | 6,000 | 100 | 0.08 mm | — | yes | Observed | 2026-12-02 | Medium grey. |
+| Olive powder-coated mug | Fill, 3 passes | 6,000 | 100 | 0.08 mm | — | yes | Observed | 2026-12-02 | Darkest of the three. |
+| Lime powder-coated mug (Hydro Cell) | Fill | 2,500 | 50–100 | 0.08 mm | — | yes | Observed | 2026-12-02 | Dark bronze at every power; Bar Keepers Friend doesn't lighten it. 6,000 ×3 the most metallic. |
 
 ## Bleed (how far engraving spreads past its edges)
 
