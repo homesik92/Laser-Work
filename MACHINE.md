@@ -12,9 +12,9 @@ ask the session owner rather than assuming them. Recorded as D-4.
 | Laser type | **Diode**, blue, ≈450 nm |
 | Optical power | **10 W** (the "60W" in the listing is the module's electrical input, not the beam power) |
 | Frame | Open frame, no enclosure: eyewear rated for 450 nm is required (`SAFETY.md`) |
-| Controller | Built-in 32-bit board running **GRBL** |
+| Controller | Built-in 32-bit board (MKS DLC) running **GRBL 1.1**, build 2022-01 (`$I`, 2026-12-02); laser mode on (`$32=1`) |
 | Connections | USB, Wi-Fi, TF (microSD) card for offline jobs; 3.5" touch screen |
-| LightBurn device type | **GRBL-M3 (1.1e or earlier)**, connected over USB serial from a Mac |
+| LightBurn device type | Was **GRBL-M3 (1.1e or earlier)**: constant power, which over-burns wherever the head slows. **Moving to a new "GRBL" device** (dynamic power, M4), which suits this firmware (D-6). Connected over USB serial from a Mac. |
 | LightBurn version | **2.2.01**, Pro trial; trial ends about **2026-12-18** (licence choice: ROADMAP 0.7) |
 | Working area | **400 × 400 mm** |
 | Origin | **Rear-right** (top-right in LightBurn's Device Settings, 2026-12-01) |
