@@ -41,6 +41,7 @@ interval in mm (or DPI for images).
 | Material | Settings | Bleed per edge | Thinnest line that marks | Date | Source |
 | --- | --- | --- | --- | --- | --- |
 | Coated aluminium bottle (rotary) | Fill 3,000 mm/min, 35–50%, 0.08 mm | ≈ 0.1 mm | 0.2 mm (faint) | 2026-12-02 | `tests/bleed-test/` |
+| Olive powder-coated mug (rotary) | Fill 8,000 mm/min, 100%, 4 passes, 0.08 mm | **under 0.1 mm**; 0.2 mm gaps stay open | 0.2 mm (clear) | 2026-12-02 | `tests/bleed-test-mini/` |
 
 ## Image engrave
 

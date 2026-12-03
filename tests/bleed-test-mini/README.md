@@ -17,3 +17,4 @@ Not rotated: B's gaps then run across the mug and D's around it, so both scan di
 
 | Date | Object | Settings | B count | D count | Thinnest bar | Bleed per edge |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | Olive powder-coated mug (final product) | Fill 8,000 mm/min, 100%, 4 passes, 0.08 mm, weighted | **6** (0.2 mm open, as a thin dark line) | **6** | 0.2 mm marks clearly | **under 0.1 mm**: no compensation needed |

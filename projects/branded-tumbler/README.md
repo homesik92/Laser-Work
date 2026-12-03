@@ -52,6 +52,10 @@ Faster with more passes comes out lighter: 6,000 ×4 medium grey, 6,000 ×3 dark
 for every multi-pass job. The machine's top speed is 10,000 mm/min, so there is a little room left
 in the same direction.
 
+Bleed on the olive coating is **under 0.1 mm per edge** (all gaps down to 0.2 mm stay open;
+0.2 mm lines mark clearly), so the final files need **no bleed compensation**, only the speck
+filter.
+
 ## Prototype draft (black mug), 2026-12-02
 
 Files on the session owner's computer: `proto-black-symbol-57mm-v2.svg` (symbol, 2.25" wide,
