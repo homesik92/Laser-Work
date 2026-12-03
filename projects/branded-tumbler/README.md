@@ -49,6 +49,24 @@ mug has **no handle**, so the wordmark goes exactly opposite the symbol by a hal
 (140.5 mm on the olive mug). Sizes: two options shown at scale (A: 2.25" symbol / 4.5"
 wordmark; B: 2.5" / 5"), awaiting a choice.
 
+## Final job: olive mug, option B
+
+File (session owner's computer): `olive-final-symbol-wordmark-B.svg`, 55 objects. One upright,
+unrolled layout: symbol 2.5" (63.5 mm) wide; wordmark only, bottom to top, 5" (127 mm) long;
+centres exactly 140.5 mm apart (half of 281.0 mm), so one job puts them opposite each other.
+Speck filter applied (17 specks); no bleed compensation.
+
+| Setting | Value |
+| --- | --- |
+| Device | RAY5 GRBL (dynamic power) · Enabled Mode(s): Rotary |
+| `$101` | 64.1 |
+| Rotary Setup | Roller · Enable on · Mirror on · Y · 56.52 · 18 mm · object 89.4 mm · OK |
+| Layer 02 | Fill · 8,000 mm/min · 100% · **4 passes** · interval 0.08 |
+| Rotation | 90°, top toward the left (reads ≈ 127.0 × 189.6 mm after rotating) |
+| Start From / Job Origin | Current Position / centre |
+| Head | Over the middle of the 6 7/8" straight section (3 7/16" from either end) |
+| Mug | Filled with water, lid tight, outside dry; the test squares facing up at the start, so the designs land a quarter-turn either side of them |
+
 ## Olive mug coating (the product)
 
 **8,000 mm/min, 100%, 4 passes, 0.08 mm, Fill** gives a clean light steel grey (2026-12-02).
