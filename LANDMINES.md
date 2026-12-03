@@ -45,6 +45,7 @@ one is found. The full story behind each is in `MACHINE.md`, `DECISIONS.md` or t
 | Landmine | What happens | Do this |
 | --- | --- | --- |
 | **Logos built from painted-over white shapes** | A laser ignores paint order, so the white loop would vanish under the fill. | Flatten from the original `.ai`: subtract white shapes in paint order (`projects/branded-tumbler/`). |
+| **Specks smaller than the laser can mark** | A logo's dry-brush fringe left a pink haze: specks under ~0.2 mm partly lift the coating instead of removing it. | Filter out engraved pieces narrower than 0.2 mm at the finished size; recheck whenever a design is scaled down. |
 | **Slivers from the subtraction** | ~200 zero-area outlines lay on real ones; LightBurn flagged 59 duplicates. | Drop every polygon and hole under 0.01 mm²; check no outlines lie within 0.05 mm. |
 | **Shapes on the same Fill layer cut holes in each other** | A cup outline inside a square on the same layer left unburned streaks. | Overlapping shapes that should both burn go on separate layers. |
 | **Tracing debris on a disabled layer** | 29 specks sat on an output-off layer, invisible until the file was read. | Read the `.lbrn2` (it's XML) or show all layers before calling a file clean. |

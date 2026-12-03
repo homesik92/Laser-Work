@@ -14,11 +14,15 @@ ignores paint order, so the file is flattened to one tone first:
 1. Open the original `.ai` as a PDF and export it to SVG with `pdftocairo -svg`, which also
    turns live text (the tagline) into outlines.
 2. Walk the shapes in paint order: union every coloured shape, subtract every white one.
-3. **Remove slivers**: drop every polygon and hole under 0.01 mm² (below the laser's spot). The
+3. **Speck filter**: drop every engraved piece narrower than 0.2 mm everywhere (the thinnest
+   line the laser marks cleanly). Below that, coating partly lifts and discolours (seen as a
+   pink haze) instead of coming off. Re-run at every new size: shrinking a design makes more
+   pieces fall under the limit.
+4. **Remove slivers**: drop every polygon and hole under 0.01 mm² (below the laser's spot). The
    subtraction leaves zero-area pieces lying exactly on real outlines; LightBurn reports them as
    duplicate shapes, and in Fill mode a duplicate cancels the area it covers. Check that no two
    outlines lie within 0.05 mm of each other.
-4. Scale to the finished width and write one even-odd filled path on a single layer.
+5. Scale to the finished width and write one even-odd filled path on a single layer.
 
 Work from the original artwork, not from a PNG or a re-export, so the designer's geometry is
 kept exactly.
@@ -41,8 +45,9 @@ not, reading direction, sizes (need the tumbler's dimensions), handle or none.
 
 ## Prototype draft (black mug), 2026-12-02
 
-Files on the session owner's computer: `proto-black-symbol-57mm.svg` (symbol, 2.25" wide,
-58 objects) and `proto-black-wordmark-114mm.svg` (wordmark only, reads bottom to top, 4.5"
+Files on the session owner's computer: `proto-black-symbol-57mm-v2.svg` (symbol, 2.25" wide,
+40 objects; v2 drops 18 specks narrower than 0.2 mm from the loop's ragged fringe, 0.04% of
+the engraved area; v1 retired) and `proto-black-wordmark-114mm.svg` (wordmark only, reads bottom to top, 4.5"
 long, 12 objects). Drawn upright; rotate top-left as usual. No bleed compensation until the
 purple mug's coating has been tested. Placement: burn one, then jog **126.2 mm** in Y (half the
 circumference) and burn the other, so they land exactly opposite. Defaults to confirm: no
@@ -74,6 +79,8 @@ wordmark strokes 0.7–0.86 mm; tagline strokes 0.20–0.26 mm (at the laser's l
 | Layer 02 | Fill · 3,000 mm/min · **40%** · 1 pass · interval **0.08** mm |
 | File | `…-63.5mm-comp1b.svg` (75 objects) |
 | Placement | Rotated 90°, top toward the left · Start From Current Position · job origin centre |
+
+| 2026-12-02 | Coated aluminium bottle, comp1b | Fill 3,000 mm/min, 40%, 1 pass, 0.08 mm | Gaps between the squares open and even; loop lines crisp at full width; wordmark clear. **Pink haze at the loop's ragged left tail**: specks below ~0.2 mm only partly lift the coating and discolour it. Led to the speck filter. |
 
 ## Plan
 
