@@ -31,7 +31,8 @@ kept exactly.
 
 | Mug | Use | Height | Straight section | Circumference | Diameter (from circumference) | Ends |
 | --- | --- | --- | --- | --- | --- | --- |
-| Purple, powder-coated | Coating tests (ladder, bleed) | 9" | ≈ 7.5" (190 mm) | **11 7/8" (301.6 mm)** | 96.0 mm (3.78") | Rounded: 7/8" top, 11/16" bottom |
+| Green (replaces purple) | Coating tests (ladder, bleed) | 8 7/8" | ≈ 6.5" (165 mm) | 9 15/16" (252.4 mm), to confirm | 80.3 mm (3.16"), to confirm | Rounded: 1 1/2" top, 5/8" bottom |
+| Purple, powder-coated (withdrawn) | — | 9" | ≈ 7.5" (190 mm) | **11 7/8" (301.6 mm)** | 96.0 mm (3.78") | Rounded: 7/8" top, 11/16" bottom |
 | Black | Prototype of the two-sided design | 8 3/8" | ≈ 6.5" (165 mm) | **9 15/16" (252.4 mm)** | 80.3 mm (3.16"); far side 126.2 mm round | Rounded: 1 3/4" top, 1/8" bottom |
 
 ## Final design direction (from the brand owner, 2026-12-02)
