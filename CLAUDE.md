@@ -10,7 +10,11 @@ Read in this order:
 2. **[MACHINE.md](MACHINE.md)**: what the laser is and what it can do. Until it is filled in,
    ask the session owner rather than assuming a laser type, wattage or bed size.
 3. **[MATERIALS.md](MATERIALS.md)**: the settings record. Use proven rows; anything else is a test.
-4. **[ROADMAP.md](ROADMAP.md)**: what's next. **[DECISIONS-INDEX.md](DECISIONS-INDEX.md)** to find
+4. **[LANDMINES.md](LANDMINES.md)**: what has already gone wrong, and the fix. Add new ones the
+   same day they are found.
+5. **[PREFLIGHT.md](PREFLIGHT.md)**: the check before every job. LightBurn's saved settings
+   are not trusted (D-5); hand the session owner the values to check against.
+6. **[ROADMAP.md](ROADMAP.md)**: what's next. **[DECISIONS-INDEX.md](DECISIONS-INDEX.md)** to find
    the decisions that govern what you're about to touch.
 
 The working methodology is vendored at `.claude/skills/dev-workflow/`. Invoke it before any
@@ -67,9 +71,11 @@ Project folder names are lowercase-with-hyphens: `projects/coaster-set-walnut/`.
   | Image engrave | raster on its own layer | — |
   | Guides, not burned | `#00FF00` green, set to Output off | 03 |
 
-  ⚠ *Unverified: from training data.* LightBurn's palette order and how it maps SVG colours
-  should be confirmed against the current LightBurn docs and the session owner's version, then
-  recorded as a decision.
+  **Verified in LightBurn 2.2.01 (2026-12-01)** by importing test SVGs: `#0000FF` → 01,
+  `#FF0000` → 02, `#00E000` → 03, `#D0D000` → 04, `#FF8000` → 05, `#00E0E0` → 06. Not yet checked:
+  `#000000` → 00 and pure `#00FF00` (use `#00E000` for layer 03 until it is).
+  An imported colour takes the settings that layer already has in the open project, so import
+  into a new project (File → New).
 
 - **Preview** every design as a PNG (`preview.png`) and look at it before calling it done.
 - Strokes for cut/score lines are thin (0.1 mm); LightBurn burns the path, not the stroke width.

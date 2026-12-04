@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="61.50mm" height="10.00mm" viewBox="0 0 61.50 10.00">
+  <!-- Powder-coat removal ladder: five 8 mm squares on layers 02-06, lowest power next to the small start marker. Fill. Runs along the object (do not rotate). -->
+    <rect x="1.0" y="1.0" width="1.5" height="1.5" fill="#FF0000"/>
+  <!-- layer 02: 50% --><rect x="4.50" y="1.0" width="8.0" height="8.0" fill="#FF0000"/>
+  <!-- layer 03: 65% --><rect x="16.50" y="1.0" width="8.0" height="8.0" fill="#00E000"/>
+  <!-- layer 04: 80% --><rect x="28.50" y="1.0" width="8.0" height="8.0" fill="#D0D000"/>
+  <!-- layer 05: 90% --><rect x="40.50" y="1.0" width="8.0" height="8.0" fill="#FF8000"/>
+  <!-- layer 06: 100% --><rect x="52.50" y="1.0" width="8.0" height="8.0" fill="#00E0E0"/>
+</svg>

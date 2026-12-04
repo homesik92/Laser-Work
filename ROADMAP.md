@@ -10,9 +10,10 @@ Deferred work and ideas are tracked as **GitHub issues**, not in this file.
 | --- | --- | --- |
 | 0.1 | Repository scaffold: docs, safety rules, workflow (D-1) | ☑ |
 | 0.2 | Project owner corrects `SEED.md` | ☐ |
-| 0.3 | Fill in `MACHINE.md`: model and rotary recorded (D-4); focus distance, origin, air assist, extraction, LightBurn version and speed units still to confirm | ◐ |
-| 0.6 | Calibrate the rotary: roller diameter, steps per rotation, a test wrap that meets itself | ☐ |
-| 0.4 | Confirm the layer colour convention against the current LightBurn docs and the installed version; record it as a decision | ☐ |
+| 0.3 | Fill in `MACHINE.md`: model and rotary recorded (D-4); focus distance, origin, air assist, extraction, speed units still to confirm; LightBurn 2.2.01 recorded; no air assist or extraction | ◐ |
+| 0.7 | Buy a LightBurn licence before the trial ends (~2026-12-18). **Core** covers GRBL machines like the RAY5; Pro adds DSP and galvo controllers the RAY5 doesn't use. Session owner's purchase | ☐ |
+| 0.6 | Calibrate the rotary: roller diameter, steps per rotation, a test wrap that meets itself. `$101` 64.1: within 2% on a weighted cardboard tube and on a water-filled bottle | ☑ |
+| 0.4 | Confirm the layer colour convention against the current LightBurn docs and the installed version; record it as a decision. Layers 01–06 verified by import (CLAUDE.md); 00 and guide green still to check | ◐ |
 | 0.5 | Turn on branch protection for `main` (session owner, in GitHub settings) | ☐ |
 
 ## Phase 1: Material library
@@ -28,7 +29,7 @@ Deferred work and ideas are tracked as **GitHub issues**, not in this file.
 
 | # | Project | Material | Status |
 | --- | --- | --- | --- |
-| 2.1 | _to choose_ | | ☐ |
+| 2.1 | Branded tumbler (`projects/branded-tumbler/`): rehearsal on a bottle, then the tumbler | Powder-coated steel | ◐ |
 
 ## Phase 3: Templates
 

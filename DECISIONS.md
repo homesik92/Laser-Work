@@ -54,3 +54,29 @@ roller rotary, which takes over the Y-axis motor connection. Manufacturer figure
 settles three standing rules: eyewear must be rated for 450 nm; clear and blue acrylic cannot
 be cut or engraved; and cutting depth per pass is limited, so thicker stock is multi-pass.
 **Attribution:** Session owner's equipment; consequences derived from the laser type.
+
+### D-5: The repository is the source of truth for settings; every job is checked before Start
+
+**Date:** 2026-12-02
+**Decision:** LightBurn's saved settings (projects, material library, Rotary Setup) are not
+trusted. Before every job, the settings in LightBurn are checked against this repository
+(`MATERIALS.md`, `MACHINE.md`, the project's README) using `PREFLIGHT.md`. Production runs do
+this every time, not only the first time.
+**Why:** The session owner has seen LightBurn reopen saved projects and library entries with
+another file's settings, and on 2026-12-02 Rotary Setup was found at its defaults after a
+restart, which left a rotary test mirrored.
+**Attribution:** Session owner's call.
+
+### D-6: Use LightBurn's "GRBL" device type (dynamic power), not "GRBL-M3"
+
+**Date:** 2026-12-02
+**Decision:** Set up a new LightBurn device of type **GRBL** for the RAY5 and use it instead of
+the original **GRBL-M3 (1.1e or earlier)** device. Keep the old device in the list as a fallback
+until the new one is proven. Rotary Setup and device settings are per device, so they are
+re-entered on the new one and checked with `PREFLIGHT.md`.
+**Why:** The controller reports GRBL 1.1 (2022 build) with laser mode on (`$32=1`), so it
+supports dynamic power (M4): power drops automatically where the head slows. With GRBL-M3 the
+laser stayed at full power while turning round at the end of each scan line, leaving darker
+bands on a powder-coat ladder. LightBurn's own setup guide recommends the GRBL profile over
+GRBL-M3.
+**Attribution:** Claude's recommendation, from the controller's reported version and settings.

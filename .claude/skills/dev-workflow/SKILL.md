@@ -73,6 +73,8 @@ Some things are the session owner's alone: running the laser, focusing, changing
 
 ## Gate 6 — Close out
 
+- [ ] Anything that went wrong this session, and its fix, added to `LANDMINES.md`.
+
 - [ ] Issues for completed work closed with evidence (a photo description or the settings used); issues filed for everything deferred.
 - [ ] `DECISIONS.md` appended and `DECISIONS-INDEX.md` updated.
 - [ ] `MATERIALS.md` updated from any test burns.
